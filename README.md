@@ -8,10 +8,10 @@
 
 VêÂ­deo explicativo com avatar e voz do Nei (Explicavideos v2): os 17 passos do OSWork copiando e colando, do terminal vazio no Windows atêÂ© o site publicado no GitHub Pages e o mesmo projeto rodando numa VPS, com o agente (Claude Code ou Codex) trabalhando dentro da pasta.
 
-- Assistir: https://inematds.github.io/oswork-terminal/videos/
-- PêÂ¡gina e cola de comandos: https://eventos.inema.pro/oswork/#comece
+- Assistir: https://linnoff88-dev.github.io/arckhe-/videos/
+- PêÂ¡gina e cola de comandos: https://eventos.ARCKHÉ.pro/oswork/#comece
 
-ConteêÂºdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
+ConteêÂºdo aberto e gratuito do [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 
