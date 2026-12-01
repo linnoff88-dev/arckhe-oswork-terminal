@@ -6,13 +6,41 @@ a{color:#FFC300}h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:.4
 .card{background:#1D2D44;border:1px solid #3E5C76;border-radius:16px;padding:20px;margin:28px 0}.card h2{margin:0 0 4px;font-size:1.3rem}.card h2 span{color:#748CAB;font-size:1rem;font-weight:500}
 video{width:100%;aspect-ratio:16/9;background:#0a0f19;border-radius:12px}
 summary{cursor:pointer;color:#FFC300;margin-top:8px}button{display:block;background:#0D1321;color:#F0EBD8;border:1px solid #3E5C76;border-radius:8px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}
-:focus-visible{outline:3px solid #FFC300;outline-offset:3px}footer{color:#748CAB;font-size:15px;margin-top:40px}</style></head>
+:focus-visible{outline:3px solid #FFC300;outline-offset:3px}footer{color:#748CAB;font-size:15px;margin-top:40px}
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style></head>
 <body><main><nav><span style="float:right"><a href="../" hreflang="pt">PT</a> · <b>EN</b> · <a href="../es/" hreflang="es">ES</a></span><a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="https://github.com/linnoff88-dev/oswork-terminal">GitHub</a></nav>
 <h1>The manager who masters the terminal: <b>OSWork in practice, one command at a time.</b></h1>
 <p class="lead">AI agents work in the terminal. If you don’t know how to open one, you can’t even see what the agent did. This video walks through all 17 OSWork steps by copying and pasting: using the terminal and folders in Windows, running Claude Code or Codex inside the project folder, setting up Git and an SSH key, publishing the site on GitHub Pages, and running the same project on a VPS.</p>
 <section class="card" id="completo"><h2>Complete <span>5min41s</span></h2>
-<video controls preload="metadata" playsinline><source src="https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-en.mp4" type="video/mp4"><track default kind="subtitles" src="completo.vtt" srclang="en" label="English"></video>
-<p><a href="https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-en.mp4">Download MP4</a> · <a href="https://github.com/linnoff88-dev/oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-en.srt">Download subtitles</a></p>
+<video controls preload="metadata" playsinline><source src="https://github.com/linnoff88-dev/arckhe-oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-en.mp4" type="video/mp4"><track default kind="subtitles" src="completo.vtt" srclang="en" label="English"></video>
+<p><a href="https://github.com/linnoff88-dev/arckhe-oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-en.mp4">Download MP4</a> · <a href="https://github.com/linnoff88-dev/arckhe-oswork-terminal/releases/download/video-v2.0.0/oswork-terminal-completo-16x9-en.srt">Download subtitles</a></p>
 <details open><summary>Chapters</summary><button type="button" data-time="0">00:00 · Hook</button><button type="button" data-time="23">00:23 · The terminal is just another window</button><button type="button" data-time="48">00:48 · Steps 1 and 2: open the terminal and create folders</button><button type="button" data-time="77">01:17 · Step 3: the most important one</button><button type="button" data-time="91">01:31 · Step 4: six commands</button><button type="button" data-time="109">01:49 · Steps 5 and 6: tools and agent</button><button type="button" data-time="138">02:18 · Step 7: the agent in the folder</button><button type="button" data-time="168">02:48 · Steps 8 and 9: Git and SSH key</button><button type="button" data-time="196">03:16 · Steps 10 and 11: connect and upload</button><button type="button" data-time="226">03:46 · Steps 12 and 13: publish and build a routine</button><button type="button" data-time="250">04:10 · A VPS: the same thing on a server</button><button type="button" data-time="293">04:53 · Other systems</button><button type="button" data-time="312">05:12 · Closing</button></details></section>
 <footer>Produced with <a href="https://linnoff88-dev.github.io/arckhe-/guia/">Explicavideos v2</a>. Course on the same topic: <a href="https://eventos.ARCKHÉ.pro/oswork/#comece">OSWork page with the command cheat sheet</a>. Get started: <a href="https://linnoff88-dev.github.io/arckhe-/">OSWork</a> · <a href="https://linnoff88-dev.github.io/arckhe-/">Agent Management — The 7 Principles</a> · <a href="https://eventos.ARCKHÉ.pro/gestao-ia/">AI and Agent Management</a>. Free and open content from <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}));</script></body></html>
